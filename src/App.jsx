@@ -8,6 +8,7 @@ export default function App() {
   console.log("DB_URL::", DB_URL);
   return (
     <div className={styles.title}>
+      <h1>수정됐다!!!!</h1>
       <UserCard
         name={"홍길동"}
         job={"개발자"}
