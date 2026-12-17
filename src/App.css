@@ -1,0 +1,29 @@
+.App {
+  text-align: center;
+  padding: 50px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+h1 {
+  color: #61dafb;
+  font-size: 48px;
+}
+
+.title {
+  color: blue;
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #61dafb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 0 5px;
+}
+
+button:hover {
+  background-color: #4fa8c5;
+}
